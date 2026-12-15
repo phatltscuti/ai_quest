@@ -1,0 +1,11 @@
+revenue by month {'2026-09': 5968, '2026-10': 5327, '2026-11': 5125} total 16420
+revenue by item [('USB cable', 4755), ('Keyboard', 3352), ('Monitor arm', 3228), ('Desk lamp', 2648), ('Notebook', 2437)]
+qty by item [('USB cable', 143), ('Monitor arm', 132), ('Keyboard', 122), ('Notebook', 108), ('Desk lamp', 104)]
+errors 7 of 60
+2026-12-10 09:04:00 ERROR db timeout
+2026-12-10 09:13:00 ERROR db timeout
+2026-12-10 09:22:00 ERROR db timeout
+2026-12-10 09:31:00 ERROR db timeout
+2026-12-10 09:40:00 ERROR db timeout
+2026-12-10 09:49:00 ERROR db timeout
+2026-12-10 09:58:00 ERROR db timeout

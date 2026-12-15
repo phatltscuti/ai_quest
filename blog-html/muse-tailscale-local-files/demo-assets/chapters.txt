@@ -1,0 +1,18 @@
+0:00 Intro
+0:14 1. Ask Muse to join the tailnet
+0:28 2. Allow once, get the approval link
+0:40 3. Approve the device
+0:49 4. Two devices in the network
+0:58 5. Muse creates an SSH key
+1:13 6. The isolated container
+1:31 7. First connection request
+1:49 8. Allow this task, list the files
+2:08 9. Sales report from 3 CSV files
+2:35 10. Action items and log analysis
+2:55 11. Tidy up the folder
+3:19 12. Check the results on my PC
+3:32 13. A file with a hidden instruction
+3:50 14. Boundary test
+4:14 15. Ask about the hidden instruction
+4:30 16. Remove the key, access denied
+4:48 Summary

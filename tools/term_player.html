@@ -12,7 +12,7 @@
   #t{position:absolute;top:39px;left:0;right:0;bottom:0;padding:10px 14px;background:#0c0c0c}
 </style></head>
 <body>
-<div class="bar"><div class="tab"><svg width="16" height="16" viewBox="0 0 16 16"><rect width="16" height="16" rx="3" fill="#012456"/><path d="M4 4l4 4-4 4" stroke="#fff" stroke-width="1.6" fill="none"/><path d="M9 12h3" stroke="#fff" stroke-width="1.6"/></svg><span id="title">Windows PowerShell</span></div><div class="cap" id="cap"></div></div>
+<div class="bar"><div class="tab"><svg width="16" height="16" viewBox="0 0 16 16"><rect width="16" height="16" rx="3" fill="#012456"/><path d="M4 4l4 4-4 4" stroke="#fff" stroke-width="1.6" fill="none"/><path d="M9 12h3" stroke="#fff" stroke-width="1.6"/></svg><span id="title">Windows PowerShell</span></div><div class="cap" id="cap" style="display:none"></div></div>
 <div id="t"></div>
 <script>
 const term = new Terminal({fontFamily:"'Cascadia Mono','Cascadia Code',Consolas,monospace", fontSize:21, lineHeight:1.15, cursorBlink:true,
@@ -26,7 +26,7 @@ window.play = async (cast, opt = {}) => {
   document.getElementById('title').textContent = cast.title || 'Windows PowerShell';
   for (const st of cast.steps) {
     document.getElementById('cap').textContent = st.comment || '';
-    document.getElementById('cap').style.display = st.comment ? '' : 'none';
+    document.getElementById('cap').style.display = opt.caption && st.comment ? '' : 'none';
     if (st.comment) { term.write('\x1b[32m# '); for (const c of st.comment) { term.write(c); await sleep(14); } term.write('\x1b[0m\r\n'); await sleep(400); }
     term.write(st.prompt + ' ');
     await sleep(500);

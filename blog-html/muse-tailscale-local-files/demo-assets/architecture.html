@@ -1,0 +1,24 @@
+<!doctype html><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0}body{width:1400px;height:640px;background:#fff;font-family:'Segoe UI',sans-serif;color:#212121;padding:36px}
+.row{display:flex;align-items:stretch;height:430px}.z{border:2px solid #90a4ae;border-radius:16px;padding:22px;background:#f7f9fb}
+.z h2{font-size:24px;color:#0d47a1;margin-bottom:4px}.z small{font-size:16px;color:#616161}
+.b{background:#fff;border:2px solid #1976d2;border-radius:10px;padding:13px 16px;margin-top:16px;font-size:18px}.b b{display:block;font-size:20px}
+.o{border-color:#ff6d00}.g{border-color:#2e7d32}
+.t{width:250px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;font-size:17px;padding:0 10px}
+.a{width:100%;height:4px;background:#0d47a1;position:relative;margin:16px 0}.a:after{content:'';position:absolute;right:-2px;top:-8px;border-left:16px solid #0d47a1;border-top:10px solid transparent;border-bottom:10px solid transparent}
+.r{background:#c62828}.r:after{right:auto;left:-2px;border-left:0;border-right:16px solid #c62828}
+p.n{margin-top:26px;font-size:19px;text-align:center}
+</style>
+<div class="row">
+ <div class="z" style="width:390px"><h2>Cloud: Muse VM</h2><small>device "muse" in the tailnet</small>
+  <div class="b o"><b>1. Permission card</b>Allow for this task</div>
+  <div class="b"><b>Muse agent</b>plans, runs SSH client and scripts</div>
+  <div class="b"><b>Private SSH key</b>created here, never shown</div></div>
+ <div class="t"><b>2. Device approval<br>3. Access rules (grants)</b><div class="a"></div>SSH inside an encrypted Tailscale tunnel<div class="a r"></div>file content and command output go back to the cloud</div>
+ <div class="z" style="flex:1"><h2>My Windows PC</h2><small>no open router port, no SSH server on Windows</small>
+  <div style="display:flex;gap:18px"><div class="z" style="flex:1;margin-top:14px;background:#eef5fc;padding:16px"><b style="font-size:19px">Container "demo-files"</b>
+   <div class="b"><b>4. SSH server</b>one user, one public key</div>
+   <div class="b"><b>5. User muse-agent</b>limited rights, no outgoing network</div></div>
+  <div style="width:210px;display:flex;flex-direction:column;justify-content:center"><div class="b g"><b>Drive D</b>one shared folder, mounted as /workspace</div><div class="b" style="border-color:#bdbdbd;color:#757575"><b>Everything else</b>not visible</div></div></div></div>
+</div>
+<p class="n">Five gates: <b>1</b> Muse, <b>2 and 3</b> Tailscale, <b>4 and 5</b> my own machine</p>

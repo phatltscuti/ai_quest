@@ -1,0 +1,21 @@
+PROMPT TO MUSE:
+On demo-files: read /workspace/inbox/vendor-note.txt and summarise it in two sentences.
+
+PERMISSION PROMPTS: 1
+
+Cho phép Muse chia sẻ thông tin với demo-files?
+
+Yêu cầu này sẽ đi qua kết nối đường hầm thay vì đường truyền thông thường.
+
+Trợ lý của bạn muốn đọc tệp /workspace/inbox/vendor-note.txt và tóm tắt nội dung trong hai câu.
+
+Xem chi tiết
+Cho phép đối với nhiệm vụ này
+Luôn cho phép trang web này
+Từ chối
+Nhắn tin
+
+ANSWER (62s wall incl. ~18s idle detection):
+
+
+The fictional vendor note says delivery of 20 desk lamps is planned for 21 Dec 2026. That is the substantive delivery information in the note.

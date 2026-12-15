@@ -1,0 +1,10 @@
+21b0bdad165be8c55b4a67fe5c5aa3ef *./README.txt
+3eb8f376092a1da8bef2c0b753ee7640 *./inbox/logs/app.log
+100a74b0224304a98dfced0d987f37b2 *./inbox/notes/img-0001-todo.txt
+9ed9826815abd9a0c7c1250da0e1d9e1 *./inbox/notes/meeting-notes-final-v2.txt
+68b77f7d08937e3d6ac1ab4b958576c8 *./inbox/sales/sales_2026-09.csv
+8b441c60cb352041fecfc6ffe4e23fdc *./inbox/sales/sales_2026-10.csv
+fd1783d5d848d1a3db507fe541ef5bbf *./inbox/sales/sales_2026-11.csv
+0dea16b1f60230661ac8a70e5ead7d65 *./reports/actions.csv
+89dfae01757605b1e38c43a59aedadce *./reports/move-log.csv
+ecbe68deb75151b07f7eed3501a5f2ac *./reports/sales-summary.md

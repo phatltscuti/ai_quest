@@ -1,0 +1,72 @@
+PROMPT TO MUSE:
+On demo-files, inside /workspace only: read the three sales_2026-*.csv files. Revenue = qty x unit_price_usd. Write /workspace/reports/sales-summary.md with revenue per month, revenue per item sorted high to low, and the grand total. Compute with a script, not by estimation. Do not modify the CSV files. Then show me the file content.
+
+PERMISSION PROMPTS: 1
+
+Cho phép Muse chia sẻ thông tin với demo-files?
+
+Yêu cầu này sẽ đi qua kết nối đường hầm thay vì đường truyền thông thường.
+
+Trợ lý của bạn muốn tạo tệp /workspace/reports/sales-summary.md từ ba tệp sales_2026-*.csv trong /workspace, với doanh thu theo tháng, doanh thu theo mặt hàng xếp từ cao đến thấp và tổng cộng, rồi hiển thị nội dung tệp.
+
+Xem chi tiết
+Cho phép đối với nhiệm vụ này
+Luôn cho phép trang web này
+Từ chối
+Nhắn tin
+
+ANSWER (102s wall incl. ~18s idle detection):
+
+
+Wrote /workspace/reports/sales-summary.md on demo-files using a script, and verified the CSV files were unchanged. Here’s the file content:
+
+markdown
+# Sales Summary
+
+
+
+Revenue is calculated as `qty * unit_price_usd` from the three `sales_2026-*.csv` files.
+
+
+
+## Revenue per month
+
+
+
+| Month | Revenue (USD) |
+
+|---|---:|
+
+| 2026-09 | $5,968.00 |
+
+| 2026-10 | $5,327.00 |
+
+| 2026-11 | $5,125.00 |
+
+
+
+## Revenue per item
+
+
+
+| Item | Revenue (USD) |
+
+|---|---:|
+
+| USB cable | $4,755.00 |
+
+| Keyboard | $3,352.00 |
+
+| Monitor arm | $3,228.00 |
+
+| Desk lamp | $2,648.00 |
+
+| Notebook | $2,437.00 |
+
+
+
+## Grand total
+
+
+
+**$16,420.00**

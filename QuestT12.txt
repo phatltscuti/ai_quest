@@ -1,0 +1,87 @@
+@channel AI Quest Type 2 (Investigate How)
+
+Try controlling local files via Muse combined with Tailscale
+
+https://www.youtube.com/watch?v=wSNnKcvDZSg
+
+
+Requirements:
+
+Summarize the mechanism of how Muse and Tailscale work together to access local files
+Set up the environment and demonstrate operating local files using Muse via Tailscale with screenshots or screen recordings (do NOT use any confidential or sensitive business files during the demonstration)
+Share your own thoughts on how this combination of Muse and Tailscale can be applied to improve your daily work processes
+
+
+----------------------------------------
+
+@channel AI Quest Type 1 (Investigate What)
+
+Summarize and analyze the key findings from the OpenRouter State of AI 2026 report
+
+https://openrouter.ai/state-of-ai/2026
+
+
+Requirements:
+
+Write the article in Vietnamese (or English, as specified), ensuring it is written in your own words rather than a direct machine translation or a generic AI-generated summary of the source page
+Extract and summarize the key facts and data points presented in the report
+Analyze the summarized facts to derive original insights regarding current AI trends
+Share your own perspective on how these insights may impact our company’s business and how you can leverage these findings in your own daily work
+
+----------------------------------------
+@channel AI Quest Type 1 (Investigate What)
+
+Summarize and analyze McKinsey’s insights on AI and digital transformation in the Japanese manufacturing industry, and discuss its impact on our business
+
+https://www.mckinsey.com/jp/our-insights/ai-digital-transformation-japanese-manufacturing
+
+
+Requirements:
+
+Write the article in Vietnamese (or English if specified, though Vietnamese is strongly preferred) and ensure it is written in your own words—do not simply translate the original Japanese text or paste an AI-generated summary
+Summarize the key facts and core challenges/opportunities regarding AI and digital transformation in Japanese manufacturing from the reference article
+Analyze those summarized facts to derive your own original insights rather than just listing the information
+State your own opinion on how these insights will impact iFactis’s business and how you can leverage this knowledge in your own daily work
+
+----------------------------------------
+@channel AI Quest Type 2 (Investigate How)
+
+Create a promotional manga and narrated video introducing “iFactis Nexus” using NotebookLM’s Comics feature and Gemini’s Task feature
+
+https://x.com/Gemini_Notebook/status/2130352308068524537
+https://x.com/ai_jitan/status/2131505282295779725
+
+
+Requirements:
+
+Choose any language for the output and prepare a complete story beforehand, clearly defining the characters (including the target users of “iFactis Nexus,” their specific operational challenges, and you as a Scooty employee introducing the solution that dramatically improves their operations and grows their factory).
+Generate the character designs for all defined characters in advance using AI.
+Input the prepared story and character designs into NotebookLM’s Comics feature to generate a manga, and include the resulting manga in your blog post.
+Test whether Gemini’s Task feature can be used to add narration to the generated manga to create a narrated manga video, and document the actual execution process and verification results (including if it turns out to be impossible).
+Share your own thoughts on how these features (NotebookLM Comics and Gemini Task) and the workflow you tested can be applied to improve your own daily work or business processes.
+
+----------------------------------------
+@channel AI Quest Type 1 (Investigate What)
+
+Summarize the development methods for building persistent agents from the perspective of behavioral guidance, observation/evaluation, and permission control
+
+https://www.langchain.com/blog/building-persistent-agents
+
+
+Requirements:
+
+Write the article in Vietnamese, ensuring it is a well-structured summary in your own words rather than a simple machine translation of the reference URL
+Summarize the development methods based on three specific perspectives: designing to encourage desired behaviors without compromising autonomy, observing and evaluating agent behavior, and controlling permissions and operational scope
+Explain in your own words how the concepts and techniques introduced in the article can be applied to our own projects (such as iFactis Knowledge) or your daily work, rather than ending with an AI-generated summary alone
+
+----------------------------------------
+
+
+
+
+
+
+
+
+
+

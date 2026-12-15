@@ -10,7 +10,7 @@ from cdp_rec import open_window, Recorder
 
 PLAYER = (Path(__file__).parent / "term_player.html").resolve().as_uri()
 
-def film_cast(cast_path, out, type_ms=32, max_gap=2500):
+def film_cast(cast_path, out, type_ms=32, max_gap=2500, caption=False):
     cast = json.loads(Path(cast_path).read_text(encoding="utf-8"))
     with sync_playwright() as p:
         b = p.chromium.connect_over_cdp("http://127.0.0.1:9222")
@@ -19,7 +19,7 @@ def film_cast(cast_path, out, type_ms=32, max_gap=2500):
         page.wait_for_timeout(800)
         rec = Recorder(page); rec.start()
         rec.pump(0.8)
-        page.evaluate("([c, o]) => { window.play(c, o); }", [cast, {"typeMs": type_ms, "maxGap": max_gap}])
+        page.evaluate("([c, o]) => { window.play(c, o); }", [cast, {"typeMs": type_ms, "maxGap": max_gap, "caption": caption}])
         while not page.evaluate("window.__done"):
             rec.pump(0.5)
         rec.stop(out)

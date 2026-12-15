@@ -1,0 +1,15 @@
+name: muse-demo
+services:
+  files:
+    build: ./docker
+    hostname: demo-files
+    cap_add: [NET_ADMIN]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 512m
+    pids_limit: 200
+    volumes:
+      - ./workspace:/workspace        # the ONLY host folder Muse can see
+      - ./keys:/keys:ro               # public key only
+      - ts-state:/var/lib/tailscale
+volumes:
+  ts-state:

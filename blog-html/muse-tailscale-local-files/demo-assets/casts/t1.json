@@ -1,0 +1,78 @@
+{
+ "title": "Windows PowerShell",
+ "steps": [
+  {
+   "comment": "The only host folder the container can see",
+   "show": "type docker-compose.yml",
+   "prompt": "PS D:\\ai_quest\\muse-demo>",
+   "events": [
+    [
+     0.046,
+     "name: muse-demo\nservices:\n  files:\n    build: ./docker\n    hostname: demo-files\n"
+    ],
+    [
+     0.046,
+     "    cap_add: [NET_ADMIN]\n    security_opt: [\"no-new-privileges:true\"]\n    mem_limit: 512m\n    pids_limit: 200\n    volumes:\n      - ./workspace:/workspace        # the ONLY host folder Muse can see\n      - ./keys:/keys:ro               # public key only\n      - ts-state:/var/lib/tailscale\nvolumes:\n  ts-state:\n"
+    ]
+   ],
+   "exit": 0,
+   "seconds": 0.05
+  },
+  {
+   "comment": "SSH server: key only, one user, no forwarding",
+   "show": "type docker\\sshd_config",
+   "prompt": "PS D:\\ai_quest\\muse-demo>",
+   "events": [
+    [
+     0.017,
+     "Port 22\nListenAddress 127.0.0.1\nHostKey /var/lib/tailscale/ssh_host_ed25519_key\n"
+    ],
+    [
+     0.017,
+     "AuthorizedKeysFile /keys/authorized_keys\nStrictModes no\nAllowUsers muse-agent\nPermitRootLogin no\nPasswordAuthentication no\nKbdInteractiveAuthentication no\nAllowTcpForwarding no\nAllowAgentForwarding no\nX11Forwarding no\nPermitTunnel no\nLogLevel VERBOSE\nSubsystem sftp internal-sftp\n"
+    ]
+   ],
+   "exit": 0,
+   "seconds": 0.02
+  },
+  {
+   "comment": "Start the isolated container",
+   "show": "docker compose up -d",
+   "prompt": "PS D:\\ai_quest\\muse-demo>",
+   "events": [
+    [
+     0.262,
+     " Container muse-demo-files-1 Running \n"
+    ]
+   ],
+   "exit": 0,
+   "seconds": 0.29
+  },
+  {
+   "comment": "Tailnet members (IP and account masked)",
+   "show": "docker compose exec files tailscale status",
+   "prompt": "PS D:\\ai_quest\\muse-demo>",
+   "events": [
+    [
+     0.213,
+     "100.x.y.z demo-files linux\n100.x.y.z muse active;\n"
+    ]
+   ],
+   "exit": 0,
+   "seconds": 0.23
+  },
+  {
+   "comment": "Firewall rule: the SSH user gets no outbound network",
+   "show": "docker compose exec files iptables -S OUTPUT",
+   "prompt": "PS D:\\ai_quest\\muse-demo>",
+   "events": [
+    [
+     0.202,
+     "-P OUTPUT ACCEPT\n-A OUTPUT -o lo -j ACCEPT\n-A OUTPUT -m owner --uid-owner 1000 -j REJECT --reject-with icmp-port-unreachable\n"
+    ]
+   ],
+   "exit": 0,
+   "seconds": 0.22
+  }
+ ]
+}

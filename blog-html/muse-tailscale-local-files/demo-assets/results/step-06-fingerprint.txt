@@ -1,0 +1,13 @@
+PROMPT TO MUSE:
+Which SSH host key fingerprint (SHA256) did you see and save for demo-files? I will compare it with the one I read on the server itself.
+
+PERMISSION PROMPTS: 0
+
+
+ANSWER (49s wall incl. ~18s idle detection):
+
+
+The ED25519 host key fingerprint I saw and saved for demo-files is:
+
+text
+SHA256:L0bkXTVt2rNh3wsAgry5vDBTKBad1598rhu4B8lXgFY

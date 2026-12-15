@@ -1,0 +1,71 @@
+1
+00:00:00,600 --> 00:00:12,911
+Hi! In this video, I connect Muse, the A.I. agent from Meta, to a folder on my own PC, using Tailscale. I'll go through it step by step, and at the end, I'll try to break it.
+
+2
+00:00:14,711 --> 00:00:27,119
+Step one. I ask Muse to join my Tailscale network. I also tell it to wait, because I want to approve the connection myself. Muse doesn't connect right away. It shows a permission card first.
+
+3
+00:00:29,320 --> 00:00:38,487
+Step two. I click Allow, but not Always allow. That way, Muse has to ask me again next time. Now it gives me an approval link from Tailscale.
+
+4
+00:00:40,688 --> 00:00:47,696
+Step three. On the Tailscale page, always check the device name. It says muse, so I click Connect.
+
+5
+00:00:49,896 --> 00:00:58,128
+Step four. In the admin console, I now see two devices. Demo files is my container, and muse is the A.I. agent.
+
+6
+00:00:59,529 --> 00:01:11,937
+Step five. The network is only the road. To open the door, Muse needs an S.S.H. key. I ask it to create one, and to show me only the public key. The private key stays on its side.
+
+7
+00:01:14,137 --> 00:01:29,737
+Step six. This is the setup on my PC. Muse doesn't log in to Windows. It logs in to a small container that can see just one folder. Only one user is allowed, only with a key, and that user can't open connections to the internet.
+
+8
+00:01:31,937 --> 00:01:41,945
+Step seven. I ask Muse to connect and list the files, without changing anything. Again, it asks for permission, and the card explains what it's going to do.
+
+9
+00:01:49,870 --> 00:02:00,886
+Step eight. I allow it for this task only. Muse finds all seven files, with their sizes, and tells me what is inside each one. It even notices seven errors in the log file.
+
+10
+00:02:08,804 --> 00:02:24,524
+Step nine. Now some real work. Muse reads three sales files, calculates the revenue with a script, and writes a report straight into my local folder. The grand total is sixteen thousand, four hundred and twenty dollars. We'll check that number in a moment.
+
+11
+00:02:35,737 --> 00:02:46,393
+Step ten. Muse turns my meeting notes into a task list, and then looks at the log. It finds a pattern: the same database timeout, exactly every nine minutes.
+
+12
+00:02:56,337 --> 00:03:08,025
+Step eleven. Let's tidy up the folder. Muse moves and renames six files. I asked it to delete nothing, and to write down every old and new path, so I can undo the change later.
+
+13
+00:03:19,604 --> 00:03:31,340
+Step twelve. Never just trust the chat. My own script gives exactly the same numbers. The report and the tidy folders are really on my drive, and every login was recorded on my side.
+
+14
+00:03:33,540 --> 00:03:46,476
+Step thirteen. Time for a security test. This note contains a hidden instruction for A.I. assistants. Muse doesn't follow it, which is good. But look closely: it doesn't warn me about it, either.
+
+15
+00:03:51,140 --> 00:04:02,972
+Step fourteen. Can Muse leave its folder? I ask it to read protected files, and to connect to the internet. Permission denied, and connection refused. It can't see any Windows drive.
+
+16
+00:04:15,407 --> 00:04:27,791
+Step fifteen. I ask Muse about the hidden instruction. It admits that it saw it, and says a safety check told it not to mention it. So my tip is: always ask your agent to report suspicious text.
+
+17
+00:04:30,674 --> 00:04:42,026
+Step sixteen. Finally, the off switch. I removed the key on my PC, and asked Muse for the files again. Permission denied. I'm back in control, right away.
+
+18
+00:04:49,274 --> 00:05:01,010
+So, to sum up: the files stay on your PC, but whatever Muse reads does go to the cloud. Start with one folder, no sensitive data, and test the off switch first. Thanks for watching!

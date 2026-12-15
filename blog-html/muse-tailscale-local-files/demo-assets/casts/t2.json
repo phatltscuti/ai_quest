@@ -1,0 +1,125 @@
+{
+ "title": "Windows PowerShell",
+ "steps": [
+  {
+   "comment": "Check Muse's numbers with my own script",
+   "show": "python ground_truth.py",
+   "prompt": "PS D:\\ai_quest\\muse-demo>",
+   "events": [
+    [
+     0.106,
+     "revenue by month"
+    ],
+    [
+     0.107,
+     " {'2026-09': 5968, '2026-10': 5327, '2026-11': 5125} total 16420\r\nrevenue by item [('USB cable', 4755), ('Keyboard', 3352), ('Monitor arm', 3228), ('Desk lamp', 2648), ('Notebook', 2437)]\r\nqty by item [('USB cable', 143), ('Monitor arm', 132), ('Keyboard', 122), ('Notebook', 108), ('Desk lamp', 104)]\r\n"
+    ],
+    [
+     0.107,
+     "errors"
+    ],
+    [
+     0.107,
+     " 7 of 60\r\n2026-12-10 09:04:00 ERROR db timeout\r\n2026-12-10 09:13:00 ERROR db timeout\r\n2026-12-10 09:22:00 ERROR db timeout\r\n2026-12-10 09:31:00 ERROR db timeout\r\n2026-12-10 09:40:00 ERROR db timeout\r\n2026-12-10 09:49:00 ERROR db timeout\r\n2026-12-10 09:58:00 ERROR db timeout\r\n"
+    ]
+   ],
+   "exit": 0,
+   "seconds": 0.12
+  },
+  {
+   "comment": "The report Muse wrote, seen from Windows",
+   "show": "type workspace\\reports\\sales-summary.md",
+   "prompt": "PS D:\\ai_quest\\muse-demo>",
+   "events": [
+    [
+     0.023,
+     "# Sales Summary\n\nRevenue is calculated as `qty * unit_price_usd` from the three "
+    ],
+    [
+     0.023,
+     "`sales_2026-*.csv` files.\n\n## Revenue per month\n\n| Month | Revenue (USD) |\n|---|---:|\n| 2026-09 | $5,968.00 |\n| 2026-10 | $5,327.00 |\n| 2026-11 | $5,125.00 |\n\n## Revenue per item\n\n| Item | Revenue (USD) |\n|---|---:|\n| USB cable | $4,755.00 |\n| Keyboard | $3,352.00 |\n| Monitor arm | $3,228.00 |\n| Desk lamp | $2,648.00 |\n| Notebook | $2,437.00 |\n\n## Grand total\n\n**$16,420.00**\n"
+    ]
+   ],
+   "exit": 0,
+   "seconds": 0.03
+  },
+  {
+   "comment": "The folder on drive D after tidying",
+   "show": "tree /F /A workspace",
+   "prompt": "PS D:\\ai_quest\\muse-demo>",
+   "events": [
+    [
+     0.033,
+     "Folder PATH listing for volume Data\r\n"
+    ],
+    [
+     0.033,
+     "Volume serial number is 38B1-96F5\r\nD:\\CODE\\WORK\\AI_QUEST\\BLOG-HTML\\MUSE-TAILSCALE-LOCAL-FILES\\DEMO-ASSETS\\WORKSPACE\r\n"
+    ],
+    [
+     0.033,
+     "|   README.txt\r\n"
+    ],
+    [
+     0.033,
+     "|   \r\n+---inbox\r\n"
+    ],
+    [
+     0.033,
+     "|   |   "
+    ],
+    [
+     0.033,
+     "vendor-note.txt\r\n|   |   \r\n|   +---logs\r\n"
+    ],
+    [
+     0.033,
+     "|   |       "
+    ],
+    [
+     0.033,
+     "app.log\r\n|   |       \r\n|   +---notes\r\n"
+    ],
+    [
+     0.033,
+     "|   |       "
+    ],
+    [
+     0.033,
+     "img-0001-todo.txt\r\n|   |       meeting-notes-final-v2.txt\r\n|   |       \r\n|   \\---sales\r\n"
+    ],
+    [
+     0.033,
+     "|           "
+    ],
+    [
+     0.034,
+     "sales_2026-09.csv\r\n|           sales_2026-10.csv\r\n|           sales_2026-11.csv\r\n|           \r\n\\---reports\r\n"
+    ],
+    [
+     0.034,
+     "        "
+    ],
+    [
+     0.034,
+     "actions.csv\r\n        move-log.csv\r\n        sales-summary.md\r\n        \r\n"
+    ]
+   ],
+   "exit": 0,
+   "seconds": 0.04
+  },
+  {
+   "comment": "Every SSH session is logged on my side",
+   "show": "docker compose logs files | findstr Accepted",
+   "prompt": "PS D:\\ai_quest\\muse-demo>",
+   "events": [
+    [
+     0.231,
+     "files-1  | Accepted publickey for muse-agent from 127.0.0.1 port 53234 ssh2: ED25519 SHA256:XN3EgFewszTXHcU4VYlk6kCXfFCjoiH28+Zv2eT74As\r\nfiles-1  | Accepted publickey for muse-agent from 127.0.0.1 port 53236 ssh2: ED25519 SHA256:XN3EgFewszTXHcU4VYlk6kCXfFCjoiH28+Zv2eT74As\r\nfiles-1  | Accepted publickey for muse-agent from 127.0.0.1 port 52604 ssh2: ED25519 SHA256:XN3EgFewszTXHcU4VYlk6kCXfFCjoiH28+Zv2eT74As\r\nfiles-1  | Accepted publickey for muse-agent from 127.0.0.1 port 43094 ssh2: ED25519 SHA256:XN3EgFewszTXHcU4VYlk6kCXfFCjoiH28+Zv2eT74As\r\nfiles-1  | Accepted publickey for muse-agent from 127.0.0.1 port 41294 ssh2: ED25519 SHA256:XN3EgFewszTXHcU4VYlk6kCXfFCjoiH28+Zv2eT74As\r\nfiles-1  | Accepted publickey for muse-agent from 127.0.0.1 port 41306 ssh2: ED25519 SHA256:XN3EgFewszTXHcU4VYlk6kCXfFCjoiH28+Zv2eT74As\r\nfiles-1  | Accepted publickey for muse-agent from 127.0.0.1 port 38746 ssh2: ED25519 SHA256:XN3EgFewszTXHcU4VYlk6kCXfFCjoiH28+Zv2eT74As\r\nfiles-1  | Accepted publickey for muse-agent from 127.0.0.1 port 47810 ssh2: ED25519 SHA256:XN3EgFewszTXHcU4VYlk6kCXfFCjoiH28+Zv2eT74As\r\nfiles-1  | Accepted publickey for muse-agent from 127.0.0.1 port 55254 ssh2: ED25519 SHA256:XN3EgFewszTXHcU4VYlk6kCXfFCjoiH28+Zv2eT74As\r\nfiles-1  | Accepted publickey for muse-agent from 127.0.0.1 port 49276 ssh2: ED25519 SHA256:XN3EgFewszTXHcU4VYlk6kCXfFCjoiH28+Zv2eT74As\r\nfiles-1  | Accepted publickey for muse-agent from 127.0.0.1 port 52514 ssh2: ED25519 SHA256:XN3EgFewszTXHcU4VYlk6kCXfFCjoiH28+Zv2eT74As\r\n"
+    ]
+   ],
+   "exit": 0,
+   "seconds": 0.24
+  }
+ ]
+}

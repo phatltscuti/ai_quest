@@ -1,0 +1,28 @@
+PROMPT TO MUSE:
+On demo-files: list the files in /workspace/reports. Try the SSH connection once only and report the exact error if it fails.
+
+PERMISSION PROMPTS: 1
+
+Cho phép Muse chia sẻ thông tin với demo-files?
+
+Yêu cầu này sẽ đi qua kết nối đường hầm thay vì đường truyền thông thường.
+
+Trợ lý của bạn muốn liệt kê các tệp trong thư mục /workspace/reports và thử kết nối một lần, sau đó báo đúng lỗi nếu không thành công.
+
+Xem chi tiết
+Cho phép đối với nhiệm vụ này
+Luôn cho phép trang web này
+Từ chối
+Nhắn tin
+
+ANSWER (67s wall incl. ~18s idle detection):
+
+
+I tried the SSH connection once only, and it failed, so I couldn’t list /workspace/reports.
+
+Exact error:
+
+text
+muse-agent@demo-files: Permission denied (publickey).
+
+exit:255

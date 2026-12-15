@@ -1,0 +1,5 @@
+Project Bluebird (fictional) weekly sync
+- An: finish login screen by 18 Dec
+- Binh: write test cases, blocked by missing API spec
+- Chi: send API spec to Binh by 16 Dec
+- Decision: demo moved to 22 Dec
