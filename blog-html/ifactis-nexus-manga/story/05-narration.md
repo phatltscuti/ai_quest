@@ -17,10 +17,10 @@ Narrator: That evening, a letter arrives with a large new order. But progress, s
 Hoshino: I want to say yes. But I do not know if we can.
 
 Page 4
-Narrator: Then Phat from Scuti visits the factory. Phat does not start with software. Phat starts with a question.
-Phat: Show me where you copy the same information.
+Narrator: Then Khai from Scuti visits the factory. Khai does not start with software. Khai starts with a question.
+Khai: Show me where you copy the same information.
 Mika: Order forty-seven is written four times!
-Phat: With iFactiS Nexus, it is one order, and one shared record. Let us start with one line.
+Khai: With iFactiS Nexus, it is one order, and one shared record. Let us start with one line.
 
 Page 5
 Narrator: Now the office links each order to planning and purchasing. Sato records finished work right at the machine. And Mr. Hoshino sees progress, stock and cost in one place.

@@ -30,12 +30,12 @@ Hoshino Parts, a fictional small metal parts factory. One office upstairs, one s
 - Mr. Hoshino: "I want to say yes. But I do not know if we can."
 - He cannot see the progress, the stock or the cost of the running jobs. He is about to refuse.
 
-## Page 4: Phat visits
+## Page 4: Khai visits
 
-- Phat from Scuti arrives. He does not open his laptop first. He asks: "Show me where you copy the same information."
+- Khai from Scuti arrives. He does not open his laptop first. He asks: "Show me where you copy the same information."
 - Together they put sticky notes on the wall: order sheet, planning sheet, purchase sheet, paper record. The same order number is written four times.
-- Phat introduces iFactiS Nexus: "One order. One shared record."
-- Phat: "Let us start with one line."
+- Khai introduces iFactiS Nexus: "One order. One shared record."
+- Khai: "Let us start with one line."
 
 ## Page 5: The new way
 

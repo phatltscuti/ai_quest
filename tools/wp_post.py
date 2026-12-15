@@ -126,7 +126,8 @@ def main():
         if "<!-- VIDEO -->" in content: content = content.replace("<!-- VIDEO -->", vb)
         else: content = content.replace("\n\n", "\n\n" + vb + "\n\n", 2) if len(out) > 2 else vb + "\n\n" + content
     content = content.replace("<!-- VIDEO -->", "")
-    data = {"title": title, "content": content, "status": "draft"}
+    data = {"title": title, "content": content}
+    if not a.post_id: data["status"] = "draft"  # bài đã có: giữ nguyên trạng thái
     if a.cats: data["categories"] = [int(x) for x in a.cats.split(",")]
     if a.tags: data["tags"] = [int(x) for x in a.tags.split(",")]
     if a.featured: data["featured_media"] = upload(s, Path(a.featured).resolve(), cache)[0]

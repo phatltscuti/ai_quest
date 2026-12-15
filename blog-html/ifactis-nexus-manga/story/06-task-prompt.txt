@@ -1,7 +1,7 @@
 Make a narrated manga video from the two attached files.
 
 1. Use the six pages of where-is-order-47.pdf in order, as they are. Do not redraw, crop or change the art.
-2. Use 05-narration.md as the spoken text, in English. Use clearly different voices for the Narrator, Mika, Sato, Mr. Hoshino and Phat. Pronounce iFactiS as "eye-FAK-tis" and Scuti as "SKOO-tee".
+2. Use 05-narration.md as the spoken text, in English. Use clearly different voices for the Narrator, Mika, Sato, Mr. Hoshino and Khai. Pronounce iFactiS as "eye-FAK-tis" and Scuti as "SKOO-tee".
 3. Keep each page on screen until its text has been spoken, plus about one second.
 4. Output one MP4, 1920x1080, with one audio track, that I can download.
 5. Do not publish or share anything, and do not use any other app or account data.

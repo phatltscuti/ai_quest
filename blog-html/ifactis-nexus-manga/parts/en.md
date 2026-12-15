@@ -20,9 +20,9 @@ Everybody who has worked with spreadsheets understands the second version. That 
 
 ### The result first
 
-Here is the finished video. It is 1 minute and 47 seconds long. The pictures come from NotebookLM Comics, and the voices and the editing come from Gemini Task. I only added quiet background music afterwards.
+The result of this experiment has two parts. The first part is a six-page manga called "Where Is Order 47?", drawn by NotebookLM Comics from my story and my character designs. You can see every page in section 4. The second part is a narrated version of the same manga: Gemini Task took the six pages and a separate narration script and returned an MP4 file of 1 minute and 47 seconds with several voices. I did not need a video editor for this. Section 5 shows how the task ran, what Gemini claimed at the end, and what I found when I checked those claims myself.
 
-YOUTUBE_EMBED_HERE
+To keep this article light, I show the manga pages and a few screenshots, and I describe the video instead of embedding it. The pages on screen are exactly the pictures that appear in the video, so the reader does not miss any visual content.
 
 ### The short version
 
@@ -76,7 +76,7 @@ So each character stands for one point of view:
 | **Mika** | Office planner | Copies the same order into several files and still cannot answer customers | The main character |
 | **Sato** | Shop floor leader | Writes results on paper, and the office sees them days later | The experienced colleague |
 | **Mr. Hoshino** | Factory owner | Cannot see progress, stock and costs, so he is afraid of a large order | The person who decides |
-| **Phat** | Scuti employee | Wants to help without forcing a huge change | The person who introduces Nexus |
+| **Khai** | Scuti employee | Wants to help without forcing a huge change | The person who introduces Nexus |
 
 I like that all three customers have the *same* problem in different forms. Mika is missing the current status, Sato is missing a simple way to report it, and Mr. Hoshino is missing the overall picture. A list of features would treat these as three modules. In a story, it becomes clear that they are one problem.
 
@@ -89,7 +89,7 @@ Yes, the Scuti employee has my name. The quest asks for it, and I have to admit 
 | 1 | The phone rings: "When will order 47 ship?" Three files, three answers. Mika runs down the stairs. | "I know this." |
 | 2 | Sato has the records, but on paper. They are typed in on Friday, and today is Tuesday. The order stopped two days ago. | "Oh no." |
 | 3 | In the evening, a large new order arrives. Mr. Hoshino wants to say yes but does not know if the factory can do it. | "What a pity." |
-| 4 | Phat visits and asks where the same information is copied. The answer: four times. They start with one production line. | "That makes sense." |
+| 4 | Khai visits and asks where the same information is copied. The answer: four times. They start with one production line. | "That makes sense." |
 | 5 | The office registers the order, Sato records the work on a tablet, and Mika answers the phone without leaving the chair. | "That would be nice." |
 | 6 | Some months later, a second line is running, and the factory accepts the large order. | A smile |
 
@@ -107,7 +107,7 @@ I wrote some rules directly into the story document, because an AI tends to fill
 
 The first rule is the most important one for a promotional text. A happy ending with a growing factory is fine in a story. A sentence like "productivity increased by 40%" would be a claim, and I have no data for it.
 
-There is another detail that I chose on purpose. On page 4, Phat does not open the laptop and start a demo. The first sentence is "Show me where you copy the same information." I think this is how a good first meeting should be: ask first, then suggest a small start. The product page says something similar, that adoption begins with the tasks where information stops flowing.
+There is another detail that I chose on purpose. On page 4, Khai does not open the laptop and start a demo. The first sentence is "Show me where you copy the same information." I think this is how a good first meeting should be: ask first, then suggest a small start. The product page says something similar, that adoption begins with the tasks where information stops flowing.
 
 ## 3. Step 2: The character designs
 
@@ -127,13 +127,13 @@ blouse, dark gray trousers, white sneakers, holding a stack of
 printed spreadsheets.
 ```
 
-Each person has one strong color: yellow for Mika, green for Sato, navy blue for Mr. Hoshino and orange for Phat. This is an old trick from comics and animation. Even if a face is small or drawn slightly differently, you know immediately who it is.
+Each person has one strong color: yellow for Mika, green for Sato, navy blue for Mr. Hoshino and orange for Khai. This is an old trick from comics and animation. Even if a face is small or drawn slightly differently, you know immediately who it is.
 
 ![The four character design sheets, generated with Gemini.](images/characters.jpg)
 
 ### 3.2 Two of the four failed at first
 
-It did not work perfectly the first time. Mika and Mr. Hoshino appeared as expected. For Sato, Gemini answered that it had encountered an error. For Phat, it claimed that it had no tool for creating images and gave me a prompt for other image generators instead, although it had just created two pictures with the same kind of prompt.
+It did not work perfectly the first time. Mika and Mr. Hoshino appeared as expected. For Sato, Gemini answered that it had encountered an error. For Khai, it claimed that it had no tool for creating images and gave me a prompt for other image generators instead, although it had just created two pictures with the same kind of prompt.
 
 I simply sent the same prompts again in new chats, and both worked. My lesson: when an AI says "I can't do this", that is sometimes a temporary state and not a real limit. One more try is cheap.
 
@@ -177,7 +177,7 @@ After about seven minutes, the comic was ready. These are the pages of the final
 
 ![Page 3: Mr. Hoshino wants to accept the large order but cannot see whether the factory is ready.](images/page-3.jpg)
 
-![Page 4: Phat asks where the information is copied, then suggests starting with one line.](images/page-4.jpg)
+![Page 4: Khai asks where the information is copied, then suggests starting with one line.](images/page-4.jpg)
 
 ![Page 5: the same phone call as on page 1, but this time Mika stays in the chair.](images/page-5.jpg)
 
@@ -197,7 +197,7 @@ A first impression is not a check, so I compared each page with my documents.
 | Product name | "iFactiS Nexus" is correct everywhere |
 | Invented numbers or results | None found |
 | Realistic product screens | None, only simple boxes and bars, as requested |
-| Job title of Phat | **Wrong**: the label said "Scuti Partner" |
+| Job title of Khai | **Wrong**: the label said "Scuti Partner" |
 | The second production line on page 6 | **Missing in the text**: the picture shows a bigger hall, but nobody says it |
 
 I also noticed some nice additions that were not in my script. On page 3, the comic shows three thought bubbles with question marks for the machine, the shelf and the pile of paper. This is a better picture for "progress, stock and costs are hidden" than anything I had written. On page 5, the stairs are empty in the background. I had described the joke, but the composition was the idea of the tool.
@@ -208,11 +208,9 @@ Not everything was an improvement. In my script, page 1 shows three spreadsheets
 
 The two mistakes were a good reason to try **Revise**. You select a page, write what should change, and can collect changes for several pages before you generate the new version.
 
-![Revise: select a page on the right, describe the change, and collect several changes before generating.](images/comics-revise.jpg)
-
 My instructions were short, and both ended with the same sentence, "Keep everything else on the page exactly the same":
 
-- Page 4: change the label from "Phat: Scuti Partner" to "Phat: Scuti Engineer".
+- Page 4: change the label from "Khai: Scuti Partner" to "Khai: Scuti Engineer".
 - Page 6: add a caption box with the text "A second line is running."
 
 This took a little more than a minute, and both changes were correct. I then compared the old and the new version. The four pages that I had not touched were practically identical, with a similarity value of 0.999999 or higher. On the two revised pages, I could not see any unwanted change in the drawings.
@@ -229,15 +227,9 @@ This was the part I was most curious about.
 
 I opened Gemini with my work account and looked for the Task button. There was none. Below the input field, there was nothing to switch.
 
-![The work account: no Task button below the input field.](images/no-task-work-account.jpg)
-
 The help page explains why: for now, Task needs a **personal** Google account and is not available for work or school accounts. So I signed in with my personal account, and there it was: a small switch with "Chat" and "Task".
 
-![The personal account: the switch between Chat and Task.](images/task-mode.jpg)
-
 Before the first task starts, Google asks for your consent, and I recommend that you really read that screen. It says that Gemini can use information from connected apps and from websites where you are signed in, that it may share information such as your name, contact details and files with third parties while it works, and that the feature is experimental.
-
-![The consent screen before the first task. Read it before you click Continue.](images/task-consent.jpg)
 
 For this experiment, I was comfortable with that, because my files contain only a fictional story. For real customer documents, I would not do it. There is also a practical problem here for companies: if a feature is only available on private accounts, employees may be tempted to upload company files to their private accounts. That should be a clear no, and I would say so before somebody tries it.
 
@@ -263,7 +255,7 @@ Make a narrated manga video from the two attached files.
 1. Use the six pages of where-is-order-47.pdf in order, as they are.
    Do not redraw, crop or change the art.
 2. Use 05-narration.md as the spoken text, in English. Use clearly
-   different voices for the Narrator, Mika, Sato, Mr. Hoshino and Phat.
+   different voices for the Narrator, Mika, Sato, Mr. Hoshino and Khai.
    Pronounce iFactiS as "eye-FAK-tis" and Scuti as "SKOO-tee".
 3. Keep each page on screen until its text has been spoken, plus about
    one second.
@@ -318,14 +310,16 @@ For the last two points, I gave only the audio track to a fresh chat. It did not
 It found three interesting details:
 
 - **Sato and Mr. Hoshino were heard as the same voice.** My script has two older men, and the second chat could not tell them apart. They never speak on the same page, so the story still works. But "distinct voices for everyone" was too optimistic.
-- **"Phat" was understood as "Pham".** I had given the pronunciation of "iFactiS" and "Scuti", but I had forgotten my own name. That was my mistake and not the tool's.
+- **The name of the Scuti character was not clear.** I had given the pronunciation of "iFactiS" and "Scuti", but I had forgotten my own name. That was my mistake and not the tool's.
 - **One small word.** "The order stopped" was heard as "The orders stopped". This could be the voice or the listener.
 
 And the listener made mistakes, too. Its time stamps went up to 1:51, although the file ends after 1:47. So please do not treat such a transcript as the truth. It is a hint that tells you which places you should listen to yourself.
 
 ### 5.5 What I added myself
 
-The video from Gemini contains only voices. I mixed in quiet background music that I generated with a small script, so there are no questions about rights. The music becomes softer when somebody speaks. Pictures and voices are unchanged. Then I uploaded the video to YouTube and embedded it here, which is easier for readers than a large video file in the article.
+The video from Gemini contains only voices, without music. For a real promotional use, I would add quiet background music with clear rights, and I would let the music become softer whenever somebody speaks. This is a small job for any video editor, and it does not change the pictures or the voices.
+
+I decided not to embed the video file in this article. A large video makes the page slow, and the six pages in section 4 already show every picture that the video contains. What the video adds is the voices and the timing, and both are described in the table above. If somebody in the company wants to use the video for a real presentation, I would first fix the two weak points that the check found: give Sato and Mr. Hoshino clearly different voice descriptions, and add the pronunciation of the Scuti character's name to the script. Both are changes in the text files, so the task can simply be run again.
 
 ### 5.6 How long did it take?
 
@@ -402,6 +396,20 @@ If I make another one, I will follow this list:
 10. Let a person who knows the product, and a person who does not, look at the result.
 
 The last point is something I have not done yet for this manga. Before anybody uses it in real marketing, the colleagues who know Nexus well should check whether the story matches how the product is introduced in reality.
+
+### 6.7 How I will use this in my own daily work
+
+The ideas above are about marketing and onboarding. But the question of the quest is also about my own work, so here is what I plan to do concretely in the next weeks.
+
+**First, a one-page comic for each new requirement that is hard to explain.** When a customer describes a problem in a meeting, I usually write notes and later turn them into a specification. The problem is that the customer only sees the specification, which is long and abstract. Next time, I will write the situation as a short story with two or three characters from the customer's side, generate one page with Comics, and send it together with the meeting notes. The question to the customer is simple: "Is this what happens in your factory?" I expect that this will bring corrections much earlier than a review of a long document. It takes me about thirty minutes, most of it for the story text, which I have to write anyway.
+
+**Second, the script files as a team template.** The five text files from this project (story, character bible, comic prompt, narration, task prompt) are a template. A colleague who wants to make a manga for another product, for example iFactiS Knowledge, can copy the files, change the product page link, the problem and the characters, and keep the rules. The rules are the valuable part: no invented numbers, exact product names, short speech bubbles, and a note that the story is fictional. These rules protect us from the typical mistakes of AI content, and nobody has to rediscover them.
+
+**Third, a check step that I take seriously.** This experiment showed me again that an AI report of "everything is done" is not the same as a check. Gemini said that all voices were distinct, and a simple second test showed that two of them sounded the same. In my development work, I see the same pattern with AI-generated code: the tool says that the tests pass, but sometimes it has changed the test. So I will keep the habit from this project: for every AI result, write down the claims, and check each claim with a method that does not depend on the same tool, or at least on the same conversation.
+
+**Fourth, I will be careful with accounts.** Task only worked on a personal account. That is fine for a fictional story, but in daily work it is a risk. Before I use Task for anything related to customers, I will ask whether a company account will get the feature, and until then I will use it only for public or invented material. I think it is important to say this clearly in the team, because a useful tool on a private account is exactly how company data ends up in the wrong place.
+
+**Fifth, measure the time honestly.** For this article, the AI waiting time was about twelve minutes in total. The real effort was several hours for reading the product page, writing the story, preparing the characters, and checking the results. If I present this workflow to the team, I will show both numbers. Otherwise people will expect a promotional manga in fifteen minutes and will be disappointed, or worse, they will skip the checks to reach that time.
 
 ## 7. FAQ
 

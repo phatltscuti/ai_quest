@@ -9,7 +9,7 @@ C={
 "mika":"Mika, office planner, woman about 30, black hair in a high ponytail, round red glasses, mustard yellow cardigan over a white blouse, dark gray trousers, white sneakers, holding a stack of printed spreadsheets.",
 "sato":"Sato, shop floor leader, man about 50, short gray hair, gray mustache, strong build, green work jacket and green cap, dark trousers, safety shoes, holding a clipboard with paper records.",
 "hoshino":"Mr. Hoshino, factory owner, man about 60, white swept-back hair, thin black rectangular glasses, navy blue vest over a light blue shirt, no tie, brown trousers.",
-"phat":"Phat, software company employee, man about 28, short black hair with a side part, no glasses, orange hoodie, plain blue backpack, blue jeans, white sneakers.",
+"khai":"Khai, software company employee, man about 28, short black hair with a side part, no glasses, orange hoodie, plain blue backpack, blue jeans, white sneakers.",
 }
 names=sys.argv[1:] or list(C)
 with sync_playwright() as p:

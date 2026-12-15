@@ -25,7 +25,7 @@ All characters are fictional adults. Keep hair, clothes and colors the same on e
 - Challenge: cannot see progress, stock and cost, so he is afraid to accept a large order.
 - Personality: kind, worried, responsible.
 
-## Phat, Scuti employee (introduces the solution)
+## Khai, Scuti employee (introduces the solution)
 
 - Man, about 28. Short black hair with a side part, no glasses.
 - Orange hoodie with a plain blue backpack, blue jeans, white sneakers.
@@ -39,4 +39,4 @@ All characters are fictional adults. Keep hair, clothes and colors the same on e
 | Mika | Yellow | Round red glasses, ponytail |
 | Sato | Green | Cap, gray mustache |
 | Mr. Hoshino | Navy | White hair, black rectangular glasses |
-| Phat | Orange | Hoodie, blue backpack |
+| Khai | Orange | Hoodie, blue backpack |
